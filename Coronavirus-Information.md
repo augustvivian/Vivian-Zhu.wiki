@@ -40,6 +40,7 @@
  - avoid public transportation: subway, bus
  - avoid touching eyes, nose and mouth when outside/before washing hands
  - change clothes after going outside, hang them in the balcony or wash them directly, shower if possible
+ - avoid family gathering, parties, concerts, festivals, and other public activities
 
 
 ### Info in Tokyo
