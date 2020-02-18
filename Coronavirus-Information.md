@@ -1,4 +1,4 @@
-`by Vivian updated 02.18.2020`
+ `by Vivian updated 02.18.2020`
 
 
 ### Info we have in China
@@ -18,9 +18,10 @@
 
 - keep the indoor air clean and flowing
 
-- bleach powder/liquid
+- bleach powder/liquid (for surface and floor)
 
-- Chlorine-containing disinfectants
+- Chlorine-containing disinfectants (for other clean purposes)
+
 
 
 #### Hand wash
@@ -32,10 +33,10 @@
 
 #### Other perscutions
 
- - Extra careful in the elevator，wear masks, avoid touching the buttons
+ - Extra careful in the elevator，wear masks, avoid touching the buttons directly (use tissues to cover your fingers)
  - avoid touching doorknobs
  - 1 - 1.5 meters distance from people, avoid talking directly, away from people who cough or sneeze
- - avoid public areas
+ - avoid public areas, crowded areas
  - avoid public transportation: subway, bus
  - avoid touching eyes, nose and mouth when outside/before washing hands
  - change clothes after going outside, hang them in the balcony or wash them directly, shower if possible
