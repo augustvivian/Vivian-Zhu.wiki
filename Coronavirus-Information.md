@@ -45,7 +45,15 @@
 
 ### Info in Tokyo
 
-**If you have any symptoms, call for consultation before going to the hospital**
+Japanese Ministry of Health, Labor and Welfare: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/newpage_00032.html
+
+Contact number for foreigners in Japan: ０５０－３８１６－２７８７ 
+
+
+
+**Info from a friend in Japan:**
+
+**If you have any symptoms, call for a consultation before going to the hospital**
 
 Call for help number in Tokyo: 03-3595-2285
 
@@ -66,9 +74,7 @@ Call for help number in Tokyo: 03-3595-2285
   - 读合同电话：03-5320-4592 
 
 
-Japanese Ministry of Health, Labor and Welfare: https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/newpage_00032.html
-
-
+Japan hospital guide: https://www.jnto.go.jp/emergency/eng/mi_guide.html
  
 
 
