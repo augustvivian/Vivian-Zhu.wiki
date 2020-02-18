@@ -45,7 +45,7 @@
 
 ### Info in Tokyo
 
-**If you have any symptoms, call for help before going to the hospital**
+**If you have any symptoms, call for consultation before going to the hospital**
 
 Call for help number in Tokyo: 03-3595-2285
 
