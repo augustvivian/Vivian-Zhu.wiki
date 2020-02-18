@@ -28,7 +28,7 @@
 
 - alcohol-based hand wash/wipes
 
-- wash hands at least 20 seconds under the flowing water
+- wash hands using soaps or hand wash gel at least 20 seconds under the flowing water
 
 
 #### Other perscutions
