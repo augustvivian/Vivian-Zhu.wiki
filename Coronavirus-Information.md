@@ -34,7 +34,7 @@
 #### Other perscutions
 
  - Extra careful in the elevator，wear masks, avoid touching the buttons directly (use tissues to cover your fingers)
- - avoid touching doorknobs
+ - avoid touching doorknobs direclty
  - 1 - 1.5 meters distance from people, avoid talking directly, away from people who cough or sneeze
  - avoid public areas, crowded areas
  - avoid public transportation: subway, bus
