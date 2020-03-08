@@ -31,13 +31,13 @@
 - wash hands using soaps or hand wash gel at least 20 seconds under the flowing water
 
 
-#### Other perscutions
+#### Other measures
 
  - Extra careful in the elevator，wear masks, avoid touching the buttons directly (use tissues to cover your fingers)
- - avoid touching doorknobs direclty
- - 1 - 1.5 meters distance from people, avoid talking directly, away from people who cough or sneeze
+ - avoid touching doorknobs directly
+ - 1 - 1.5 meters distance from people, avoid talking to them directly, away from people who cough or sneeze
  - avoid public areas, crowded areas
- - avoid public transportation: subway, bus
+ - avoid public transportation: subway, bus, trains
  - avoid touching eyes, nose and mouth when outside/before washing hands
  - change clothes after going outside, hang them in the balcony or wash them directly, shower if possible
  - avoid family gathering, parties, concerts, festivals, and other public activities
